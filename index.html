@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Интерактивный атлас сетевых протоколов: 39 тем, поиск, категории и карта связей" name="description"/>
+  <title>
+   Protocol Atlas — Атлас сетевых протоколов
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+  <link href="atlas-theme.css" rel="stylesheet"/>
+  <link href="atlas-motion.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="app">
+   <aside class="sidebar">
+    <a class="brand" href="#/">
+     ◈
+     <span>
+      PROTOCOL
+      <span class="brand-accent">
+       ATLAS
+      </span>
+     </span>
+    </a>
+    <div class="side-label">
+     НАВИГАЦИЯ
+    </div>
+    <a class="nav-link" href="#/">
+     ▦   Атлас протоколов
+    </a>
+    <a class="nav-link" href="#/graph">
+     ◎   Топология связей
+    </a>
+    <a class="nav-link" href="#/scenarios">
+     ↗   Протоколы в действии
+    </a>
+    <a class="nav-link" href="#/glossary">≡   Терминология</a>
+    <a class="nav-link" href="#/models">▤   Сетевые модели</a>
+    <a class="nav-link" href="#/about">
+     ◈   О проекте
+    </a>
+    <div class="side-label">
+     ОБЛАСТИ ЗНАНИЙ
+    </div>
+    <div id="side-cats">
+    </div>
+    <div class="sidebar-bottom">
+     Исследование цифровых систем
+     <br/>
+     <small>
+      39 протоколов · 9 категорий
+     </small>
+    </div>
+   </aside>
+   <main class="main">
+    <header class="topbar">
+     <button aria-label="Открыть меню" class="menu" id="menu">
+      ☰
+     </button>
+     <span class="crumb" id="crumb">
+      Обзор / Атлас протоколов
+     </span>
+     <span class="top-status">
+      <i>
+      </i>
+      DIGITAL INFRASTRUCTURE ATLAS
+     </span>
+    </header>
+    <div class="content" id="content">
+    </div>
+    <footer>
+     PROTOCOL ATLAS · Учебный проект ·
+     <a href="https://protocol-explorer-alpha.vercel.app/" rel="noopener" target="_blank">
+      Исходный ресурс ↗
+     </a>
+    </footer>
+   </main>
+  </div>
+  <script src="data.js">
+  </script>
+  <script src="protocol-details.js"></script>
+  <script src="glossary.js"></script>
+  <script src="network-models.js"></script>
+  <script src="app.js">
+  </script>
+  <script src="atlas-motion.js">
+  </script>
+ </body>
+</html>
